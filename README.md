@@ -64,7 +64,7 @@ The project follows these 10 practical phases:
 - Network: Host-only (192.168.56.0/24)
 
 The Ubuntu endpoint sends security events to the Wazuh Manager for centralized monitoring and analysis.
-
+![Wazuh Home SOC Lab Architecture](wazuh-soc-lab-architecture.png)
 ## Evidence and Screenshots
 [View Evidence Screenshots](Evidence/)
 Screenshots documenting the practical work include:
