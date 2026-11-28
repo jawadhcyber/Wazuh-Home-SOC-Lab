@@ -66,7 +66,7 @@ The project follows these 10 practical phases:
 The Ubuntu endpoint sends security events to the Wazuh Manager for centralized monitoring and analysis.
 
 ## Evidence and Screenshots
-
+[View Evidence Screenshots](Evidence/)
 Screenshots documenting the practical work include:
 
 - Wazuh dashboard overview
