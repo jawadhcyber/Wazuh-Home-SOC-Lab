@@ -67,6 +67,7 @@ The Ubuntu endpoint sends security events to the Wazuh Manager for centralized m
 ![Wazuh Home SOC Lab Architecture](wazuh-soc-lab-architecture.png)
 ## Evidence and Screenshots
 [View Evidence Screenshots](Evidence/)
+
 Screenshots documenting the practical work include:
 
 - Wazuh dashboard overview
