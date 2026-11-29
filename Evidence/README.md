@@ -17,4 +17,4 @@ This folder contains screenshots and documentation from the completed Wazuh Home
 
 The incident report documents a controlled failed sudo authentication test and its detection using Wazuh.
 
-More evidence files will be added to this folder.
+All screenshots and investigation records are organized in this folder to demonstrate the practical work completed during the Wazuh Home SOC Lab.
